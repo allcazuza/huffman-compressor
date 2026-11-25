@@ -19,13 +19,13 @@ Descompressao concluida: 119200 bytes escritos em 'relatorio_restaurado.txt'
 
 ## Por que este projeto
 
-A ideia não é reinventar o `gzip`, e sim mostrar, de forma direta e
+A ideia não é reinventar a roda, e sim mostrar, de forma direta e
 verificável, o domínio de conceitos fundamentais de Engenharia da
 Computação:
 
 - **Estruturas de dados:** implementação manual de uma fila de
   prioridade (min-heap binário) e de uma árvore binária.
-- **Algoritmos gulosos:** construção ótima de códigos de comprimento
+- **Algoritmos gulosos:** construção de códigos de comprimento
   variável via Huffman, com análise de complexidade.
 - **Manipulação de bits e formatos binários:** leitura/escrita bit a
   bit, definição de um formato de arquivo próprio (`.huff`) com
