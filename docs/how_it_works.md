@@ -90,7 +90,7 @@ serializar a estrutura da árvore em si, que ocuparia mais espaço.
   (entropia de Shannon) — dados sem redundância estatística não podem
   ser comprimidos.
 
-## 6. Limitações conhecidas (e por que estão documentadas, não escondidas)
+## 6. Limitações conhecidas.
 
 - O alfabeto é fixo em 256 símbolos (bytes), não usa modelagem de
   ordem superior (como pares de bytes ou contexto), então não chega
