@@ -1,8 +1,7 @@
 # Como funciona
 
 Este documento explica, em profundidade, o algoritmo e as decisões de
-implementação — útil como referência para estudar antes de explicar o
-projeto em uma entrevista.
+implementação.
 
 ## 1. A ideia central
 
