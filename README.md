@@ -17,7 +17,7 @@ $ ./huffman decompress relatorio.huff relatorio_restaurado.txt
 Descompressao concluida: 119200 bytes escritos em 'relatorio_restaurado.txt'
 ```
 
-## Por que este projeto
+## Objetivos do projeto
 
 A ideia não é reinventar a roda, e sim mostrar, de forma direta e
 verificável, o domínio de conceitos fundamentais de Engenharia da
@@ -32,9 +32,9 @@ Computação:
   cabeçalho versionado.
 - **Gerência de memória em C:** alocação/liberação manual de árvores e
   buffers, sem vazamentos (testado com `valgrind`, ver seção Testes).
-- **Rigor com casos extremos:** arquivo vazio, arquivo com um único
-  símbolo distinto, e dados de alta entropia são tratados
-  explicitamente e testados — não ignorados.
+- **Casos extremos:** arquivo vazio, arquivo com um único símbolo
+  distinto e dados de alta entropia têm tratamento explícito e
+  são cobertos pelos testes.
 
 ## Como o algoritmo funciona (resumo)
 
